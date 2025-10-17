@@ -1,5 +1,5 @@
 # Measures of Reading Ease and NOVA Food Processing Classification on Ingredients Lists in the United States 
-This is the GitHub README page for the above titled project submitted to [tbd].
+This is the GitHub README page for the above titled project submitted to IEEE ICHI 2024
 
 ### Data Download and Do a little Preprocessing
 
